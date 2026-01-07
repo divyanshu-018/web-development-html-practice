@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Embedded Inside It</title>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: rgba(255, 221, 68, 0.267);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .video-container{
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,1);
+        }
+
+        video{
+            max-width: 100%;
+            border-radius: 6px;
+        }
+    </style>
+</head>
+<body>
+    <div class="video-container">
+
+        <h2>My Embedded Video</h2>
+        <video controls width="500">
+            <source src="Apharan_S01E01_Ek_Haseena_Thi_Ek_Deewana_Tha_Apharan_Season_1_1080p.mkv" type="video/mp4">
+            Your Browser Does Not Support The Video Tag.
+        </video>
+    </div>
+</body>
+</html>
